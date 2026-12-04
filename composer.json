@@ -6,6 +6,9 @@
         "composer/satis": "dev-main"
     },
     "config": {
+        "platform": {
+            "php": "8.4.0"
+        },
         "allow-plugins": {
             "composer/satis": true
         }
